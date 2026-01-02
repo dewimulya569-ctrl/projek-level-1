@@ -1,0 +1,102 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: Arial, sans-serif;
+}
+
+.navbar {
+	position: absolute;
+	top: 0;
+	width: 100%;
+	padding: 20px 0;
+}
+
+.navbar ul {
+	display: flex;
+	justify-content: flex-end;
+	list-style: none;
+	padding-right: 40px;
+}
+
+.navbar a{
+	color: white;
+	text-decoration: none;
+	margin: 0 20px;
+	font-weight: 500;
+	transition: color 0.3s;
+}
+
+.navbar a:hover{
+	color:#4fc3f7;
+}
+
+.hero{
+	padding: 80px 20px;
+	display: flex;
+	gap: 40px;
+	justify-content:center;
+	align-items: center;
+	text-align: left;
+	background: linear-gradient(135deg, #06132f, #091c47, #0c255e);
+	
+}
+
+.hero-image img{
+	width: 280px;
+	height: 280px;
+	border-radius: 50%;
+	object-fit: cover;
+	background: rgba(255,255,255,0.1);
+}
+
+.hero-text{
+	color: white;
+	max-width: 380px;
+}
+
+.profile {
+	width: 150px;
+	border-radius: 50%;
+	margin-bottom: 20px;
+}
+
+.profile:hover {
+	transform: scale(1.05);
+}
+
+.btn{
+	display: inline-block;
+	margin-top: 20px;
+	padding: 10px 20px;
+	background: linear-gradient(135deg, #06132f, #091c47, #0c255e);
+	color: white;
+	text-decoration: none;
+}
+
+.btn:hover {
+	background: linear-gradient(135deg, #06132f, #091c47, #0c255e);
+}
+
+.about{
+	padding: 60px 20px;
+	text-align: center;
+	font-size: 16px;
+	line-height: 1.8;
+	margin-bottom; 20px;
+}
+
+.about:hover{
+	background-color: #eee;
+}
+
+.contact{
+	padding: 90px 40px;
+	text-align: center;
+	background: linear-gradient(135deg, #06132f, #091c47, #0c255e);
+	color: white;
+}
+
+.contact p:hover{
+	color: cyan;
+}
